@@ -1,9 +1,9 @@
 {
   "game": "URBAN LIFE",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minimumLauncherVersion": "1.0.0",
   "executable": "UrbanLife.exe",
-  "packageUrl": "https://github.com/yormsstudio-code/yrmz-launcher/releases/download/v0.1.0/URBAN_LIFE_v0.1.0_PrivatePlaytest.zip",
-  "sha256": "578766011AC92333CA2159DAECE9CB4982A86FEB71F36C352380BE84B6EA766C",
-  "releaseNotes": "Initial private playtest build by YRMZ Interactive."
+  "packageUrl": "https://github.com/yormsstudio-code/yrmz-launcher/releases/download/v0.1.1/URBAN_LIFE_v0.1.1_PrivatePlaytest.zip",
+  "sha256": "CC380F711D69192C7975EFA4A33390FC8D3E9F4DC8D91DEB979B8664E9F135F3",
+  "releaseNotes": "\uD83D\uDEA7 **URBAN LIFE \u2014 Latest Build Release Notes**\n\nA new development build is here!\n\n**What\u0027s New \u0026 Updated**\n- Improved NPC activities and food vendor interactions.\n- Tricycle traffic and AI behavior improvements.\n- Enhanced third-person camera with GTA-inspired shoulder aiming.\n- Updated minimap and planned GPS waypoint navigation.\n- Improved city lighting, environment, and sound effects.\n- Ongoing road, sidewalk, collision, and physics fixes.\n- Coliseum, Balay Daku, and city landmark improvements.\n\n**Under Development**\n- Interactive pause menu and full-screen city map.\n- GPS markers and navigation.\n- Further NPC, traffic, and environment optimization.\n\nMore improvements are coming!\n\n**URBAN LIFE \u2014 Experience the City. Live Your Story.**"
 }
