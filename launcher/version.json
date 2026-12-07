@@ -1,10 +1,9 @@
-
 {
   "game": "URBAN LIFE",
   "version": "0.1.0",
   "minimumLauncherVersion": "1.0.0",
   "executable": "UrbanLife.exe",
-  "packageUrl": "https://github.com/yormsstudio-code/ymz-launcher/releases/download/v0.0.1/URBAN_LIFE_v0.1.0_PrivatePlaytest.zip",
-  "sha256": "CC0B9F7594ED487C0A41DEE4ED9E756017EE7FCBF8313827D8D95842EDA00850",
-  "releaseNotes": "Initial private playtest build by YMZ Interactive."
+  "packageUrl": "https://github.com/yormsstudio-code/yrmz-launcher/releases/download/v0.1.0/URBAN_LIFE_v0.1.0_PrivatePlaytest.zip",
+  "sha256": "578766011AC92333CA2159DAECE9CB4982A86FEB71F36C352380BE84B6EA766C",
+  "releaseNotes": "Initial private playtest build by YRMZ Interactive."
 }
