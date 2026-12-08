@@ -1,9 +1,9 @@
 {
   "game": "URBAN LIFE",
-  "version": "0.1.2",
+  "version": "0.1.21",
   "minimumLauncherVersion": "1.0.0",
   "executable": "UrbanLife.exe",
-  "packageUrl": "https://github.com/yormsstudio-code/yrmz-launcher/releases/download/v0.1.2/URBAN_LIFE_v0.1.2_PrivatePlaytest.zip",
+  "packageUrl": "https://github.com/yormsstudio-code/yrmz-launcher/releases/download/v0.1.21/URBAN_LIFE_v0.1.2_PrivatePlaytest.zip",
   "sha256": "0F4102079CE83672C095B0D8193421451B1C2BBE4C24698D3529AECAA6DB4FFD",
-  "releaseNotes": "bg"
+  "releaseNotes": "\uD83C\uDFAE URBAN LIFE \u2014 Latest Build Update\n\nNew startup experience coming to URBAN LIFE!\n\n**What\u0027s New:**\n- Custom Windows game executable icon.\n- New main menu before entering the game.\n- New Settings, Credits, and Quit options.\n- Cinematic loading screen.\n- Background photos from our BACKGROUNDS folder.\n- Improved startup flow and scene transitions.\n\nA more polished PC gaming experience, from launch to gameplay!\n\nURBAN LIFE \u2014 Experience the City. Live Your Story."
 }
