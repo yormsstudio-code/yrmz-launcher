@@ -1,9 +1,9 @@
 {
   "game": "URBAN LIFE",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "minimumLauncherVersion": "1.0.0",
   "executable": "UrbanLife.exe",
-  "packageUrl": "https://github.com/yormsstudio-code/yrmz-launcher/releases/download/v0.1.21/URBAN_LIFE_v0.1.2_PrivatePlaytest.zip",
-  "sha256": "0F4102079CE83672C095B0D8193421451B1C2BBE4C24698D3529AECAA6DB4FFD",
-  "releaseNotes": "\uD83C\uDFAE URBAN LIFE \u2014 Latest Build Update\n\nNew startup experience coming to URBAN LIFE!\n\n**What\u0027s New:**\n- Custom Windows game executable icon.\n- New main menu before entering the game.\n- New Settings, Credits, and Quit options.\n- Cinematic loading screen.\n- Background photos from our BACKGROUNDS folder.\n- Improved startup flow and scene transitions.\n\nA more polished PC gaming experience, from launch to gameplay!\n\nURBAN LIFE \u2014 Experience the City. Live Your Story."
+  "packageUrl": "https://github.com/yormsstudio-code/yrmz-launcher/releases/download/v0.1.22/URBAN_LIFE_v0.1.22_PrivatePlaytest.zip",
+  "sha256": "8BDF1F761C32C2E1777388B88AA696B794FCD13E7C3E1D830F67DC410E2B151E",
+  "releaseNotes": "\uD83C\uDFAE URBAN LIFE \u2014 Development Update\n\nNew improvements are coming!\n\n- \uD83C\uDFB5 Main menu background music.\n- \uD83C\uDFAC Custom URBAN LIFE startup branding.\n- \uD83D\uDDA5\uFE0F New main menu with Settings, Credits, and Quit.\n- \uD83D\uDDBC\uFE0F Cinematic loading screen using custom backgrounds.\n- \uD83C\uDFAE Improved startup and loading experience.\n\nWe\u0027re continuing to build a more immersive and polished open-world experience.\n\nURBAN LIFE \u2014 Experience the City. Live Your Story."
 }
