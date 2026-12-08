@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:33:03.5935768Z",
+  "updatedAt": "2026-12-08T05:35:44.3110354Z",
   "announcements": [
     {
       "id": "ann-9b420de4",
@@ -9,6 +9,15 @@
       "imageUrl": "https://raw.githubusercontent.com/yormsstudio-code/yrmz-launcher/main/launcher/news-assets/1062d1cd-182e-4fc1-bc59-d7e091994c24-20261208053252.png",
       "isPublished": true,
       "order": 0
+    },
+    {
+      "id": "ann-fac239ee",
+      "category": "ANNOUNCEMENT",
+      "title": "\uD83D\uDCE2  YRMZ INTERACTIVE IS LOOKING FOR VOLUNTEERS!",
+      "description": "As URBAN LIFE continues its development, we\u0027re opening opportunities for passionate individuals who want to be part of our game development journey!\n\nWe\u0027re currently looking for volunteers for the following roles:\n\n\uD83C\uDF99\uFE0F VOICE ACTORS / ACTRESSES\n- Male and female voice talents\n- Character dialogue and NPC interactions\n- Natural conversational voice delivery\n\n\uD83C\uDFA7 SOUND \u0026 MUSIC SPECIALIST\n- Background music and soundtrack\n- Environmental and ambient sounds\n- Sound effects and audio implementation\n- Music mixing and mastering\n\nWho can apply?\n- Beginners and experienced individuals are welcome.\n- Passionate about gaming and creativity.\n- Willing to collaborate with an independent game development team.\n- Creative, responsible, and open to feedback.\n\nVOLUNTEER OPPORTUNITY\n\nThis is a volunteer-based collaboration for an independent, solo-developed game project. It\u0027s a chance to contribute your talent, gain experience, and have your work become part of URBAN LIFE.\n\nInterested? Send us a message or contact us through our official channels.\n\nLet\u0027s build something together!\n\nYRMZ INTERACTIVE\nIndependent Development. Creative Collaboration. One Vision.",
+      "imageUrl": "",
+      "isPublished": true,
+      "order": 1
     }
   ]
 }
