@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:21:31.5611277Z",
+  "updatedAt": "2026-12-08T05:21:56.5566342Z",
   "announcements": [
     {
       "id": "ann-9b420de4",
@@ -7,7 +7,7 @@
       "title": "\uD83D\uDCE2 URBAN LIFE \u2013 NOW UNDER PRIVATE TESTING!",
       "description": "We\u0027re excited to announce that URBAN LIFE has officially entered its Private Testing Phase! \uD83C\uDFAE\n\nAt this stage, our focus is to identify bugs, fix issues, test gameplay mechanics, and improve overall game performance.\n\nWe\u0027re counting on our private testers to help us find issues and share their feedback before the next development milestone.\n\nWhat we\u0027re testing:\n\n\uD83D\uDC1B Bug and glitch detection\n\n\uD83C\uDFAE Gameplay and mechanics\n\n\u2699\uFE0F Performance and optimization\n\n\uD83C\uDFD9\uFE0F Environment and world exploration\n\n\uD83D\uDCA1 General feedback and suggestions\n\nPlease remember that this is still a work in progress. Bugs, unfinished features, and unexpected issues are part of the testing process.\n\nEvery report helps us make URBAN LIFE better.\n\nThank you for supporting an independent, solo-developed game.\n\nBuilt from our hometown. Made with passion. Developed by YRMZ Interactive.",
       "imageUrl": "https://raw.githubusercontent.com/yormsstudio-code/yrmz-launcher/main/launcher/news-assets/Urban-Sunset-Game-Announcement-20261208051859.png",
-      "isPublished": false,
+      "isPublished": true,
       "order": 0
     }
   ]
