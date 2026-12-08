@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T05:08:23.6947679Z",
+  "updatedAt": "2026-12-08T05:19:29.9662112Z",
   "announcements": [
     {
-      "id": "ann-0bed93b0",
-      "category": "DEVELOPMENT UPDATE",
-      "title": "\uD83D\uDCE2 DEVELOPMENT ANNOUNCEMENT: PRIVATE TESTING NOW OPEN!",
-      "description": "Our game has officially entered **Private Testing**! \uD83C\uDFAE\n\nWe\u0027re now conducting initial testing to identify bugs, glitches, performance issues, and other areas that need improvement before the next release.\n\nDuring this phase, selected testers will help us:\n- \uD83D\uDC1B Identify and report bugs.\n- \u2699\uFE0F Test gameplay and performance.\n- \uD83C\uDFAE Check game mechanics and features.\n- \uD83D\uDCA1 Provide feedback and suggestions.\n\nEvery report and piece of feedback will help us improve the game.\n\n**This is an important step toward making URBAN LIFE better.**\n\nThank you for being part of our development journey!\n\n\u2014 **YRMZ Interactive**",
-      "imageUrl": "https://raw.githubusercontent.com/yormsstudio-code/yrmz-launcher/main/launcher/news-assets/URBAN_LIFE_icon-20261208050716.png",
-      "isPublished": true,
+      "id": "ann-9b420de4",
+      "category": "ANNOUNCEMENT",
+      "title": "\uD83D\uDCE2 URBAN LIFE \u2013 NOW UNDER PRIVATE TESTING!",
+      "description": "We\u0027re excited to announce that URBAN LIFE has officially entered its Private Testing Phase! \uD83C\uDFAE\n\nAt this stage, our focus is to identify bugs, fix issues, test gameplay mechanics, and improve overall game performance.\n\nWe\u0027re counting on our private testers to help us find issues and share their feedback before the next development milestone.\n\nWhat we\u0027re testing:\n\n\uD83D\uDC1B Bug and glitch detection\n\n\uD83C\uDFAE Gameplay and mechanics\n\n\u2699\uFE0F Performance and optimization\n\n\uD83C\uDFD9\uFE0F Environment and world exploration\n\n\uD83D\uDCA1 General feedback and suggestions\n\nPlease remember that this is still a work in progress. Bugs, unfinished features, and unexpected issues are part of the testing process.\n\nEvery report helps us make URBAN LIFE better.\n\nThank you for supporting an independent, solo-developed game.\n\nBuilt from our hometown. Made with passion. Developed by YRMZ Interactive.",
+      "imageUrl": "https://raw.githubusercontent.com/yormsstudio-code/yrmz-launcher/main/launcher/news-assets/Urban-Sunset-Game-Announcement-20261208051859.png",
+      "isPublished": false,
       "order": 0
     }
   ]
